@@ -188,7 +188,15 @@ function ProjectCard({ project }: { project: StudioProject }) {
             <TiltLayer depth={20} className="relative w-full min-h-[112px] rounded-xl bg-gradient-to-br from-[#162132] via-[#111A28] to-[#0B1019] border border-[#D4AF37]/25 mb-6 p-4 flex flex-col justify-between">
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-mono text-[#D4AF37] uppercase tracking-wider">
-                  {project.isLibrary ? 'Developer Tool / Package' : 'Enterprise Client System'}
+                  {project.isLibrary
+                    ? 'Developer Tool / Package'
+                    : project.category === 'client'
+                      ? 'Enterprise Client System'
+                      : project.category === 'developer-tool'
+                        ? 'Developer Tool'
+                        : project.category === 'mobile-pwa'
+                          ? 'Cross-Platform & Offline App'
+                          : 'Studio Platform'}
                 </span>
                 <span className="text-[11px] font-mono text-slate-400">
                   {project.date}

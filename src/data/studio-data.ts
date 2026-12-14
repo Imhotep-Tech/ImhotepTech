@@ -96,7 +96,7 @@ export const studioConfig = {
   established: 2023,
   shareUrl: "https://www.imhotep-tech.com/community",
   stats: [
-    { label: "Published Platforms", value: "10", detail: "Real production web & mobile projects" },
+    { label: "Published Platforms", value: "12", detail: "Real production web & mobile projects" },
     { label: "Published Packages", value: "4", detail: "PyPI libraries & developer APIs" },
     { label: "Years Active", value: "3+ Years", detail: "Founded in Cairo, Egypt in 2023" },
   ]
@@ -139,6 +139,87 @@ export const founderData: FounderInfo = {
 };
 
 export const studioProjects: StudioProject[] = [
+  {
+    id: "imhotep-openboard",
+    title: "ImhotepOpenBoard — Offline-First Project & Day Manager",
+    url: "https://imhotep-openboard.vercel.app/",
+    date: "December 2026",
+    category: "platform",
+    categories: ["platform", "mobile-pwa", "developer-tool"],
+    description: "Offline-first project and day manager for Mac, Android, and Web — an Imhotep Tech fork of OpenBoard adding Today (My Day), zero-backend AES-256-GCM encrypted GitHub sync, live Markdown notes, and built-in CLI & MCP support for AI agents.",
+    features: [
+      "Today (My Day) personal task view alongside Kanban, List, Spaces, and ⌘K command bar.",
+      "Zero-backend E2EE GitHub sync using PBKDF2-HMAC-SHA256, AES-256-GCM, and a 3-way field merge engine.",
+      "Built-in openboard CLI and MCP server enabling Claude, Codex, and AI agents to read and update tasks.",
+      "Cross-platform native builds: SwiftUI (macOS), Kotlin + Jetpack Compose (Android), and React + WASM static PWA.",
+      "Local-first SQLite & IndexedDB persistence with zero accounts, daily JSON backups, and per-field edit history."
+    ],
+    image: "/imhotep_openboard.png",
+    imageAlt: "ImhotepOpenBoard Project & Day Manager",
+    priority: "high",
+    featured: true,
+    tags: [
+      { name: "Rust", color: "text-amber-400 bg-amber-500/10 border-amber-500/20" },
+      { name: "SwiftUI", color: "text-sky-400 bg-sky-500/10 border-sky-500/20" },
+      { name: "Kotlin / Compose", color: "text-purple-400 bg-purple-500/10 border-purple-500/20" },
+      { name: "React + WASM PWA", color: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20" },
+      { name: "MCP & CLI", color: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20" },
+      { name: "E2EE GitHub Sync", color: "text-blue-400 bg-blue-500/10 border-blue-500/20" }
+    ],
+    buttons: [
+      {
+        text: "Explore OpenBoard",
+        url: "https://imhotep-openboard.vercel.app/",
+        icon: "external-link"
+      },
+      {
+        text: "Source Code",
+        url: "https://github.com/Imhotep-Tech/ImhotepOpenBoard",
+        icon: "github"
+      }
+    ],
+    metrics: "Mac, Android & Web · 4.4 MB"
+  },
+  {
+    id: "imhotep-francoarab",
+    title: "Imhotep FrancoArab — Offline Arabic Transliteration for macOS",
+    url: "https://imhotep-francoarab.vercel.app/",
+    date: "December 2026",
+    category: "platform",
+    categories: ["platform", "developer-tool"],
+    description: "100% offline, open-source native macOS menu bar app for writing Arabic without an Arabic keyboard or laptop stickers — powered by a sub-2ms Rust transliteration core and macOS's built-in Arabic dictionary.",
+    features: [
+      "Sub-2ms local Rust engine (imhotep-core) with K-best phonetic beam search and macOS NSSpellChecker refinement.",
+      "Cursor-anchored floating candidate HUD via macOS Accessibility API with zero-freeze native event tapping.",
+      "Auto-detects English words, URLs, emails, and code identifiers (camelCase/snake_case) while preserving raw text on Esc.",
+      "Customizable Egyptian & MSA phonology rules (including 8 → غ / ق toggle), custom shortcuts, and local personal learning.",
+      "Interactive web playground in English, Arabic, and Franco with zero cloud calls and zero telemetry."
+    ],
+    image: "/imhotep_francoarab.png",
+    imageAlt: "Imhotep FrancoArab macOS App",
+    priority: "high",
+    featured: true,
+    tags: [
+      { name: "Rust", color: "text-amber-400 bg-amber-500/10 border-amber-500/20" },
+      { name: "Swift / AppKit", color: "text-sky-400 bg-sky-500/10 border-sky-500/20" },
+      { name: "macOS Native", color: "text-blue-400 bg-blue-500/10 border-blue-500/20" },
+      { name: "100% Offline", color: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20" },
+      { name: "C ABI / FFI", color: "text-purple-400 bg-purple-500/10 border-purple-500/20" }
+    ],
+    buttons: [
+      {
+        text: "Try Playground",
+        url: "https://imhotep-francoarab.vercel.app/",
+        icon: "external-link"
+      },
+      {
+        text: "Source Code",
+        url: "https://github.com/Imhotep-Tech/ImhotepFrancoArab",
+        icon: "github"
+      }
+    ],
+    metrics: "Sub-2ms Rust Core · 100% Offline"
+  },
   {
     id: "dastet-al3ab",
     title: "Dastet Al3ab — Offline Party Games Bundle",

@@ -2,6 +2,83 @@ import { libraries as libraryItems } from './libraries';
 
 const baseProjects = [
     {
+      title: "ImhotepOpenBoard — Offline-First Project & Day Manager",
+      url: "https://imhotep-openboard.vercel.app/",
+      date: "December 14, 2026",
+      description: "Offline-first project and day manager for Mac, Android, and Web — an Imhotep Tech fork of OpenBoard adding Today (My Day), zero-backend AES-256-GCM encrypted GitHub sync, live Markdown notes, and built-in CLI & MCP support for AI agents.",
+      features: [
+        "Today (My Day) personal task view alongside Kanban, List, Spaces, and ⌘K command bar.",
+        "Zero-backend E2EE GitHub sync using PBKDF2-HMAC-SHA256, AES-256-GCM, and a 3-way field merge engine.",
+        "Built-in openboard CLI and MCP server enabling Claude, Codex, and AI agents to read and update tasks.",
+        "Cross-platform native builds: SwiftUI (macOS), Kotlin + Jetpack Compose (Android), and React + WASM static PWA.",
+        "Local-first SQLite & IndexedDB persistence with zero accounts, daily JSON backups, and per-field edit history."
+      ],
+      image: "/imhotep_openboard.png",
+      imageAlt: "ImhotepOpenBoard Project & Day Manager",
+      priority: "high",
+      featured: true,
+      tags: [
+        { name: "Rust", color: "bg-orange-900/50" },
+        { name: "SwiftUI", color: "bg-blue-900/50" },
+        { name: "Kotlin / Compose", color: "bg-purple-900/50" },
+        { name: "React + WASM PWA", color: "bg-cyan-900/50" },
+        { name: "MCP & CLI", color: "bg-green-900/50" },
+        { name: "E2EE GitHub Sync", color: "bg-indigo-900/50" }
+      ],
+      buttons: [
+        {
+          text: "Explore OpenBoard",
+          url: "https://imhotep-openboard.vercel.app/",
+          style: "bg-accent hover:bg-accent/80",
+          icon: "fas fa-external-link-alt"
+        },
+        {
+          text: "View on GitHub",
+          url: "https://github.com/Imhotep-Tech/ImhotepOpenBoard",
+          style: "bg-gray-800 hover:bg-gray-700",
+          icon: "fab fa-github"
+        }
+      ]
+    },
+    {
+      title: "Imhotep FrancoArab — Offline Arabic Transliteration for macOS",
+      url: "https://imhotep-francoarab.vercel.app/",
+      date: "December 14, 2026",
+      description: "100% offline, open-source native macOS menu bar app for writing Arabic without an Arabic keyboard or laptop stickers — powered by a sub-2ms Rust transliteration core and macOS's built-in Arabic dictionary.",
+      features: [
+        "Sub-2ms local Rust engine (imhotep-core) with K-best phonetic beam search and macOS NSSpellChecker refinement.",
+        "Cursor-anchored floating candidate HUD via macOS Accessibility API with zero-freeze native event tapping.",
+        "Auto-detects English words, URLs, emails, and code identifiers (camelCase/snake_case) while preserving raw text on Esc.",
+        "Customizable Egyptian & MSA phonology rules (including 8 → غ / ق toggle), custom shortcuts, and local personal learning.",
+        "Interactive web playground in English, Arabic, and Franco with zero cloud calls and zero telemetry."
+      ],
+      image: "/imhotep_francoarab.png",
+      imageAlt: "Imhotep FrancoArab macOS App",
+      priority: "high",
+      featured: true,
+      tags: [
+        { name: "Rust", color: "bg-orange-900/50" },
+        { name: "Swift / AppKit", color: "bg-blue-900/50" },
+        { name: "macOS Native", color: "bg-gray-800/50" },
+        { name: "100% Offline", color: "bg-green-900/50" },
+        { name: "C ABI / FFI", color: "bg-purple-900/50" }
+      ],
+      buttons: [
+        {
+          text: "Try Playground",
+          url: "https://imhotep-francoarab.vercel.app/",
+          style: "bg-accent hover:bg-accent/80",
+          icon: "fas fa-external-link-alt"
+        },
+        {
+          text: "View on GitHub",
+          url: "https://github.com/Imhotep-Tech/ImhotepFrancoArab",
+          style: "bg-gray-800 hover:bg-gray-700",
+          icon: "fab fa-github"
+        }
+      ]
+    },
+    {
       title: "Dastet Al3ab — Offline Party Games Bundle",
       url: "https://dastet-al3ab.vercel.app/",
       date: "July 12, 2026",
